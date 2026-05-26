@@ -1,2 +1,20 @@
-# data-visualization-projects
-Portfolio project for data analysis and data visualization using Power BI, Tableau, and analytics tools.
+# Data Analytics Portfolio
+
+Welcome to my data analytics portfolio repository.
+
+This repository contains projects related to:
+- Data Analysis
+- Data Visualization
+- Power BI Dashboard
+- Tableau Dashboard
+- Business Intelligence
+
+## Tools & Technologies
+- Power BI
+- Tableau
+- Microsoft Excel
+- SQL
+
+## Author
+Sefia Nur Rohmah
+Information Systems Student
